@@ -2,6 +2,58 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
 <atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 16.7.0 — На сколько брелоков хватит пластика?</title>
+<guid>https://monostl-blog.github.io/16.7.0/</guid><link>https://monostl-blog.github.io/16.7.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:09:03 GMT</pubDate><description>Весь тираж весит меньше ста граммов, а одного цвета всё равно может не хватить. Теперь Mono показывает расход каждой катушки и подбирает тираж по остаткам.</description>
+<enclosure url="https://monostl-blog.github.io/spools.mp4" type="video/mp4" length="468744"/></item>
+<item><title>Mono Studio 16.6.0 — Как исчезает фон</title>
+<guid>https://monostl-blog.github.io/16.6.0/</guid><link>https://monostl-blog.github.io/16.6.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:05:01 GMT</pubDate><description>Посмотрите на уши корги. Сначала вокруг них ещё виден голубой фон. Через мгновение он бледнеет, и вдоль шерсти проходит тонкая белая линия. Так можно увидеть первую вырезку, пока Mono уточняет края.</description>
+<enclosure url="https://monostl-blog.github.io/cutlive.mp4" type="video/mp4" length="553537"/></item>
+<item><title>Mono Studio 16.5.0 — Обратная связь 3.0. Покажите проблему на модели</title>
+<guid>https://monostl-blog.github.io/16.5.0/</guid><link>https://monostl-blog.github.io/16.5.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:01:59 GMT</pubDate><description>Как объяснить, какую именно границу цвета хочется сгладить на мордочке корги? Поставьте метку пальцем и поверните брелок. Автор Mono увидит то же место под тем же углом.</description>
+<enclosure url="https://monostl-blog.github.io/feedbackthree.mp4" type="video/mp4" length="876837"/></item>
+<item><title>Mono Studio 16.4.0 — Ушко для ленты и пробник на три отверстия</title>
+<guid>https://monostl-blog.github.io/16.4.0/</guid><link>https://monostl-blog.github.io/16.4.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:48:18 GMT</pubDate><description>Плоская лента сминается в круглом отверстии? Теперь можно сделать в брелоке короткую или длинную прорезь. Перед печатью всего портрета проверьте посадку на маленькой пластине.</description>
+<enclosure url="https://monostl-blog.github.io/strap.mp4" type="video/mp4" length="496065"/></item>
+<item><title>Mono Studio 16.3.0 — Потяните за угол тикета</title>
+<guid>https://monostl-blog.github.io/16.3.0/</guid><link>https://monostl-blog.github.io/16.3.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:35:06 GMT</pubDate><description>Попробуйте медленно потянуть за правый угол. Сначала поднимется край у пальца, затем линия отрыва побежит влево. Если отпустить пораньше, бумага качнётся и вернётся на место.</description>
+<enclosure url="https://monostl-blog.github.io/paperpull.mp4" type="video/mp4" length="518023"/></item>
+<item><title>Mono Studio 16.2.0 — Как примерить три размера брелока до печати</title>
+<guid>https://monostl-blog.github.io/16.2.0/</guid><link>https://monostl-blog.github.io/16.2.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:32:12 GMT</pubDate><description>Какой брелок удобнее носить на ключах, шириной четыре или шесть сантиметров? Распечатайте сразу три бумажных шаблона, вырежьте их и приложите к связке.</description>
+<enclosure url="https://monostl-blog.github.io/fitting.mp4" type="video/mp4" length="505059"/></item>
+<item><title>Mono Studio 16.1.0 — Как перекрасить оба уха корги одним касанием</title>
+<guid>https://monostl-blog.github.io/16.1.0/</guid><link>https://monostl-blog.github.io/16.1.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:20:19 GMT</pubDate><description>Коричневый оттенок уже есть на носу. Возьмите его пипеткой и коснитесь одного рыжего пятна. В режиме «Весь слой» поменяются оба уха и пятна у глаз.</description>
+<enclosure url="https://monostl-blog.github.io/bucket.mp4" type="video/mp4" length="522697"/></item>
+<item><title>Mono Studio 16.0.0 — Как рождается брелок и как повторить его стиль</title>
+<guid>https://monostl-blog.github.io/16.0.0/</guid><link>https://monostl-blog.github.io/16.0.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:10:46 GMT</pubDate><description>Сначала у корги появляются тёмная основа и ушко. Затем ложатся коричневый, рыжий и кремовый слои. Понравились цвета? Теперь их можно передать другу вместе с формой и размером брелока.</description>
+<enclosure url="https://monostl-blog.github.io/birth.mp4" type="video/mp4" length="571673"/></item>
+<item><title>Mono Studio 15.8.0 — У тикета появился отрывной край</title>
+<guid>https://monostl-blog.github.io/15.8.0/</guid><link>https://monostl-blog.github.io/15.8.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:10:14 GMT</pubDate><description>Если случайно отправили отзыв или приложили лишнее фото, потяните за нижнюю часть карточки. Mono спросит, точно ли вы хотите удалить обращение.</description>
+<enclosure url="https://monostl-blog.github.io/tear.mp4" type="video/mp4" length="536214"/></item>
+<item><title>Mono Studio 15.7.0 — Сколько миллиметров в ушке брелока?</title>
+<guid>https://monostl-blog.github.io/15.7.0/</guid><link>https://monostl-blog.github.io/15.7.0/</link>
+<pubDate>Wed, 30 Dec 2026 19:03:41 GMT</pubDate><description>В «Снимке» появилась линейка. Она находит края модели и просветы, а несколько замеров можно сохранить на одном PNG. На примере с корги проверим отверстие для кольца.</description>
+<enclosure url="https://monostl-blog.github.io/gauge.mp4" type="video/mp4" length="498829"/></item>
+<item><title>Mono Studio 15.6.0 — Как дополнить отправленный отзыв</title>
+<guid>https://monostl-blog.github.io/15.6.0/</guid><link>https://monostl-blog.github.io/15.6.0/</link>
+<pubDate>Wed, 30 Dec 2026 18:54:19 GMT</pubDate><description>Вспомнили важную деталь уже после отправки? В «Обратной связи 2.1» можно найти карточку обращения, добавить снимок или уточнение и связать его с первым сообщением.</description>
+<enclosure url="https://monostl-blog.github.io/receipts.mp4" type="video/mp4" length="537413"/></item>
+<item><title>Mono Studio 15.5.0 — Как оставить только мордочку</title>
+<guid>https://monostl-blog.github.io/15.5.0/</guid><link>https://monostl-blog.github.io/15.5.0/</link>
+<pubDate>Wed, 30 Dec 2026 18:45:07 GMT</pubDate><description>Из одного фото корги можно сделать два разных брелока. На первом останутся уши и весь силуэт, а на втором будет только мордочка в круглой рамке. Саму область можно задать двумя касаниями.</description>
+<enclosure url="https://monostl-blog.github.io/shapes.mp4" type="video/mp4" length="549473"/></item>
+<item><title>Mono Studio 15.4.0 — Обратная связь 2.0</title>
+<guid>https://monostl-blog.github.io/15.4.0/</guid><link>https://monostl-blog.github.io/15.4.0/</link>
+<pubDate>Wed, 30 Dec 2026 18:33:58 GMT</pubDate><description>Покажите на брелоке, что хотелось бы изменить. Теперь к обращению можно приложить текущий ракурс модели и подписать до пяти деталей прямо на снимке.</description>
+<enclosure url="https://monostl-blog.github.io/pins.mp4" type="video/mp4" length="465087"/></item>
 <item><title>Mono Studio 15.3.0 — Брелок за один оборот</title>
 <guid>https://monostl-blog.github.io/15.3.0/</guid><link>https://monostl-blog.github.io/15.3.0/</link>
 <pubDate>Wed, 30 Dec 2026 18:25:10 GMT</pubDate><description>Покажите рисунок, толщину и обратную сторону брелока в одном файле. Во вкладке «Анимация» можно сохранить полный оборот, лёгкое покачивание или отдельный кадр.</description>
