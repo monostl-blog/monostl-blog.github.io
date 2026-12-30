@@ -2,6 +2,30 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
 <atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 17.2.0 — Три стиля портрета на одной полоске</title>
+<guid>https://monostl-blog.github.io/17.2.0/</guid><link>https://monostl-blog.github.io/17.2.0/</link>
+<pubDate>Wed, 30 Dec 2026 21:09:08 GMT</pubDate><description>Какой стиль лучше передаст линию века на маленьком брелоке? Сравните один и тот же глаз в трёх вариантах и напечатайте их вместе.</description>
+<enclosure url="https://monostl-blog.github.io/stylestest.mp4" type="video/mp4" length="492248"/></item>
+<item><title>Mono Studio 17.1.0 — Глаза и губы на пробном отпечатке</title>
+<guid>https://monostl-blog.github.io/17.1.0/</guid><link>https://monostl-blog.github.io/17.1.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:50:51 GMT</pubDate><description>Будет ли виден глаз на готовом брелоке? Теперь можно напечатать небольшой участок лица в том же масштабе, оценить результат и поправить портрет до печати всей модели.</description>
+<enclosure url="https://monostl-blog.github.io/facetile.mp4" type="video/mp4" length="517587"/></item>
+<item><title>Mono Studio 17.0.0 — Сколько катушек нужно корги</title>
+<guid>https://monostl-blog.github.io/17.0.0/</guid><link>https://monostl-blog.github.io/17.0.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:45:17 GMT</pubDate><description>У брелока с корги четыре цвета. Но для двух тёмных оттенков Mono предлагает одну и ту же чёрную катушку. Посмотрите, насколько они отличаются, и решите, стоит ли покупать четвёртую.</description>
+<enclosure url="https://monostl-blog.github.io/printlive.mp4" type="video/mp4" length="699164"/></item>
+<item><title>Mono Studio 16.8.2 — Снег на кнопках и брелок в движении</title>
+<guid>https://monostl-blog.github.io/16.8.2/</guid><link>https://monostl-blog.github.io/16.8.2/</link>
+<pubDate>Wed, 30 Dec 2026 20:40:23 GMT</pubDate><description>На телефоне вернули шапку на логотип, снежные края кнопок и тихий снегопад. Под брелоком остались «Выбрать фото» и «Открыть пример».</description>
+<enclosure url="https://monostl-blog.github.io/snowphone.mp4" type="video/mp4" length="453034"/></item>
+<item><title>Mono Studio 16.8.1 — История действий и корзина для тикета</title>
+<guid>https://monostl-blog.github.io/16.8.1/</guid><link>https://monostl-blog.github.io/16.8.1/</link>
+<pubDate>Wed, 30 Dec 2026 20:33:18 GMT</pubDate><description>Откройте пример с корги и нажмите на значок обратной связи. Теперь в истории сразу видно, что вы делали перед отправкой. А если отправили тикет случайно, его можно скомкать и выбросить.</description>
+<enclosure url="https://monostl-blog.github.io/paperbin.mp4" type="video/mp4" length="523657"/></item>
+<item><title>Mono Studio 16.8.0 — Брелок из фото на телефоне</title>
+<guid>https://monostl-blog.github.io/16.8.0/</guid><link>https://monostl-blog.github.io/16.8.0/</link>
+<pubDate>Wed, 30 Dec 2026 20:29:12 GMT</pubDate><description>Под готовым брелоком теперь две кнопки. Выберите своё фото или откройте пример с корги, чтобы попробовать редактор без снимка.</description>
+<enclosure url="https://monostl-blog.github.io/mobile.mp4" type="video/mp4" length="473457"/></item>
 <item><title>Mono Studio 16.7.0 — На сколько брелоков хватит пластика?</title>
 <guid>https://monostl-blog.github.io/16.7.0/</guid><link>https://monostl-blog.github.io/16.7.0/</link>
 <pubDate>Wed, 30 Dec 2026 20:09:03 GMT</pubDate><description>Весь тираж весит меньше ста граммов, а одного цвета всё равно может не хватить. Теперь Mono показывает расход каждой катушки и подбирает тираж по остаткам.</description>
