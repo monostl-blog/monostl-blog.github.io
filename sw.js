@@ -1,6 +1,6 @@
 // Only the static blog. Range requests for videos always go to the server.
-const cacheName='mono-blog:5d5368d9ddfd03aa';
-const pages=new Set(["/rubik.woff2","/style.css","/player.js","/","/14.11.0/","/colors.webp","/colors-detail.webp","/14.10.0/","/versions.webp","/versions-detail.webp","/14.9.1/","/palette.webp","/palette-detail.webp","/14.9.0/","/paper.webp","/paper-detail.webp","/14.8.0/","/shot.webp","/shot-detail.webp","/14.7.0/","/projects.webp","/projects-detail.webp","/14.6.0/","/print.webp","/print-detail.webp","/14.5.0/","/base.webp","/base-detail.webp","/feed.xml","/sitemap.xml","/mono.svg","/robots.txt"]);
+const cacheName='mono-blog:478bf77a8fa4f015';
+const pages=new Set(["/rubik.woff2","/style.css","/player.js","/","/15.0.0/","/welcome.webp","/welcome-detail.webp","/14.11.0/","/colors.webp","/colors-detail.webp","/14.10.0/","/versions.webp","/versions-detail.webp","/14.9.1/","/palette.webp","/palette-detail.webp","/14.9.0/","/paper.webp","/paper-detail.webp","/14.8.0/","/shot.webp","/shot-detail.webp","/14.7.0/","/projects.webp","/projects-detail.webp","/14.6.0/","/print.webp","/print-detail.webp","/14.5.0/","/base.webp","/base-detail.webp","/feed.xml","/sitemap.xml","/mono.svg","/robots.txt"]);
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
   for(const name of await caches.keys()){
