@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
+<atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 14.10.0 — Две версии рядом и под шторкой</title>
+<guid>https://monostl-blog.github.io/14.10.0/</guid><link>https://monostl-blog.github.io/14.10.0/</link>
+<pubDate>Wed, 30 Dec 2026 17:04:27 GMT</pubDate><description>Какая кайма лучше смотрится на брелоке? Теперь можно сравнить два сохранённых варианта, передвинуть границу между ними и открыть тот, который понравился.</description>
+<enclosure url="https://monostl-blog.github.io/versions.mp4" type="video/mp4" length="294763"/></item>
+<item><title>Mono Studio 14.9.1 — Четыре палитры для корги</title>
+<guid>https://monostl-blog.github.io/14.9.1/</guid><link>https://monostl-blog.github.io/14.9.1/</link>
+<pubDate>Wed, 30 Dec 2026 17:03:55 GMT</pubDate><description>Примерьте цвета на готовом брелоке прямо на главной странице. Своё фото можно добавить позже.</description>
+<enclosure url="https://monostl-blog.github.io/palette.mp4" type="video/mp4" length="497058"/></item>
+<item><title>Mono Studio 14.9.0 — Брелок в масштабе 1:1</title>
+<guid>https://monostl-blog.github.io/14.9.0/</guid><link>https://monostl-blog.github.io/14.9.0/</link>
+<pubDate>Wed, 30 Dec 2026 16:45:24 GMT</pubDate><description>Как понять, не слишком ли велик брелок для связки ключей? Теперь его можно примерить на экране или распечатать на бумаге в масштабе 1:1.</description>
+<enclosure url="https://monostl-blog.github.io/paper.mp4" type="video/mp4" length="1846033"/></item>
+<item><title>Mono Studio 14.8.0 — Снимки 3D‑модели в PNG</title>
+<guid>https://monostl-blog.github.io/14.8.0/</guid><link>https://monostl-blog.github.io/14.8.0/</link>
+<pubDate>Wed, 30 Dec 2026 16:30:32 GMT</pubDate><description>Теперь можно сохранить брелок в выбранном ракурсе, показать обе стороны или добавить размеры. Панели редактора останутся за кадром.</description>
+<enclosure url="https://monostl-blog.github.io/shot.mp4" type="video/mp4" length="2010311"/></item>
+<item><title>Mono Studio 14.7.0 — Поиск и избранное в проектах</title>
+<guid>https://monostl-blog.github.io/14.7.0/</guid><link>https://monostl-blog.github.io/14.7.0/</link>
+<pubDate>Wed, 30 Dec 2026 16:13:01 GMT</pubDate><description>Сохраните удачный вариант, отметьте его звездой и продолжите работу в копии. Вернуться к оригиналу теперь можно через фильтр «Избранное».</description>
+<enclosure url="https://monostl-blog.github.io/projects.mp4" type="video/mp4" length="193909"/></item>
+<item><title>Mono Studio 14.6.0 — Арт-принт из фотографии</title>
+<guid>https://monostl-blog.github.io/14.6.0/</guid><link>https://monostl-blog.github.io/14.6.0/</link>
+<pubDate>Wed, 30 Dec 2026 15:53:54 GMT</pubDate><description>В конвертере появились три узора. Спираль, волны и точки передают полутона чёрно-белым рисунком, который можно сохранить в SVG или PNG.</description>
+<enclosure url="https://monostl-blog.github.io/print.mp4" type="video/mp4" length="437666"/></item>
+<item><title>Mono Studio 14.5.0 — Карта основы перед печатью</title>
+<guid>https://monostl-blog.github.io/14.5.0/</guid><link>https://monostl-blog.github.io/14.5.0/</link>
+<pubDate>Wed, 30 Dec 2026 15:34:11 GMT</pubDate><description>На экране портрет выглядит цельным, хотя детали нижнего слоя могут лежать отдельно. Теперь в конвертере можно найти такие участки до экспорта STL.</description>
+<enclosure url="https://monostl-blog.github.io/base.mp4" type="video/mp4" length="227113"/></item>
+</channel></rss>
