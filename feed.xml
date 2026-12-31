@@ -2,6 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
 <atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 20.3.0 — Как сохранить бледную надпись</title>
+<guid>https://monostl-blog.github.io/20.3.0/</guid><link>https://monostl-blog.github.io/20.3.0/</link>
+<pubDate>Thu, 31 Dec 2026 17:35:03 GMT</pubDate><description>На серой табличке MILA буквы чуть светлее фона. В прошлой версии Mono поднимал всю табличку целиком, и надпись исчезала. Теперь на те же 0,6 мм поднимаются только буквы.</description>
+<enclosure url="https://monostl-blog.github.io/faint.mp4" type="video/mp4" length="578617"/></item>
+<item><title>Mono Studio 20.2.0 — Два слоя для логотипа</title>
+<guid>https://monostl-blog.github.io/20.2.0/</guid><link>https://monostl-blog.github.io/20.2.0/</link>
+<pubDate>Thu, 31 Dec 2026 17:16:34 GMT</pubDate><description>У рисунка MILA всего два цвета. Раньше в стиле «Портрет» он получал четыре слоя, и вокруг букв появлялась лишняя ступенька. Теперь Mono сам выбирает два уровня рельефа.</description>
+<enclosure url="https://monostl-blog.github.io/autolayers.mp4" type="video/mp4" length="608977"/></item>
+<item><title>Mono Studio 20.1.0 — Размер ушка прямо на брелоке</title>
+<guid>https://monostl-blog.github.io/20.1.0/</guid><link>https://monostl-blog.github.io/20.1.0/</link>
+<pubDate>Thu, 31 Dec 2026 16:55:43 GMT</pubDate><description>Как сделать ушко толще, если отверстие уже подходит под кольцо? У корги мы увеличили внешний диаметр с 8,6 до 13,2 мм одним движением. Отверстие сохранило диаметр 4,2 мм.</description>
+<enclosure url="https://monostl-blog.github.io/eyelet.mp4" type="video/mp4" length="552456"/></item>
 <item><title>Mono Studio 20.0.0 — Очки для портрета и три пробы на одной ленте</title>
 <guid>https://monostl-blog.github.io/20.0.0/</guid><link>https://monostl-blog.github.io/20.0.0/</link>
 <pubDate>Thu, 31 Dec 2026 16:39:49 GMT</pubDate><description>Примерили круглую оправу на брелок «Анфас». В мастерской можно подогнать оправу по лицу и сравнить две толщины линии с исходным портретом до печати целого брелока.</description>
