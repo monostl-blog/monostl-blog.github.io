@@ -2,6 +2,34 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
 <atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 18.8.0 — Примерочная Mono Pop</title>
+<guid>https://monostl-blog.github.io/18.8.0/</guid><link>https://monostl-blog.github.io/18.8.0/</link>
+<pubDate>Thu, 31 Dec 2026 09:11:57 GMT</pubDate><description>Как сидят часы, за что фигурка держит ноутбук и подойдут ли наушники к шапке? Соберите образ и поверните его в профиль. Своё фото можно сверить с результатом прямо в редакторе.</description>
+<enclosure url="https://monostl-blog.github.io/wardrobe.mp4" type="video/mp4" length="535031"/></item>
+<item><title>Mono Studio 18.7.0 — Два блика одним касанием и проба штриха</title>
+<guid>https://monostl-blog.github.io/18.7.0/</guid><link>https://monostl-blog.github.io/18.7.0/</link>
+<pubDate>Thu, 31 Dec 2026 08:50:48 GMT</pubDate><description>Как понять, останутся ли на портрете маленькие блики после пересчёта под сопло? Откройте новый пример «Анфас» и сравните глаза до и после правки на одной полоске STL.</description>
+<enclosure url="https://monostl-blog.github.io/strokeproof.mp4" type="video/mp4" length="474812"/></item>
+<item><title>Mono Studio 18.6.0 — Соберите свою Pop-фигурку с любимыми вещами</title>
+<guid>https://monostl-blog.github.io/18.6.0/</guid><link>https://monostl-blog.github.io/18.6.0/</link>
+<pubDate>Thu, 31 Dec 2026 08:46:40 GMT</pubDate><description>Чёрные глаза, большая голова и миниатюрный ноутбук под мышкой. В Mono Toys можно собрать коллекционную фигурку по фотографии, подобрать ей восемь аксессуаров и написать имя на коробке.</description>
+<enclosure url="https://monostl-blog.github.io/pop.mp4" type="video/mp4" length="527817"/></item>
+<item><title>Mono Studio 18.5.0 — Соберите свою 3D-фигурку в Mono Toys</title>
+<guid>https://monostl-blog.github.io/18.5.0/</guid><link>https://monostl-blog.github.io/18.5.0/</link>
+<pubDate>Thu, 31 Dec 2026 08:15:16 GMT</pubDate><description>Как будет выглядеть ваш персонаж, если он поднимет руку или застынет в прыжке? Загрузите портрет, выберите позу и поверните фигурку пальцем.</description>
+<enclosure url="https://monostl-blog.github.io/people.mp4" type="video/mp4" length="590017"/></item>
+<item><title>Mono Studio 18.4.0 — Глаза и губы на одной ленте проб</title>
+<guid>https://monostl-blog.github.io/18.4.0/</guid><link>https://monostl-blog.github.io/18.4.0/</link>
+<pubDate>Thu, 31 Dec 2026 07:54:25 GMT</pubDate><description>Чтобы проверить мелкие детали портрета, можно напечатать их рядом в масштабе брелока. На примере в профиль лента с глазом и губами весит около 0,57 г по расчёту Mono.</description>
+<enclosure url="https://monostl-blog.github.io/detailstrip.mp4" type="video/mp4" length="495344"/></item>
+<item><title>Mono Studio 18.3.0 — Каким меня видишь? Коробка с сюрпризом в Mono Toys</title>
+<guid>https://monostl-blog.github.io/18.3.0/</guid><link>https://monostl-blog.github.io/18.3.0/</link>
+<pubDate>Thu, 31 Dec 2026 07:47:30 GMT</pubDate><description>Внутри коробки может оказаться зайка в наушниках или панда с бантом. Откройте случайную фигурку или предложите другу собрать персонажа для вас.</description>
+<enclosure url="https://monostl-blog.github.io/toybox.mp4" type="video/mp4" length="599496"/></item>
+<item><title>Mono Studio 18.2.0 — Сделай красиво в три или четыре слоя</title>
+<guid>https://monostl-blog.github.io/18.2.0/</guid><link>https://monostl-blog.github.io/18.2.0/</link>
+<pubDate>Thu, 31 Dec 2026 07:38:38 GMT</pubDate><description>У корги в три цвета уже видны нос и глаза. Четвёртый цвет добавляет тени у ушей. Теперь можно сравнить эти рисунки, сохранив размер брелока и место для кольца.</description>
+<enclosure url="https://monostl-blog.github.io/layerstyle.mp4" type="video/mp4" length="516951"/></item>
 <item><title>Mono Studio 18.1.0 — Как добавить блик в глазу на брелоке</title>
 <guid>https://monostl-blog.github.io/18.1.0/</guid><link>https://monostl-blog.github.io/18.1.0/</link>
 <pubDate>Thu, 31 Dec 2026 07:27:29 GMT</pubDate><description>Иногда портрету не хватает одного светлого штриха. Теперь его можно нарисовать прямо на рельефе, сверить с фото и проверить на маленьком пробнике.</description>
