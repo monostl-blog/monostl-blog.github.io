@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://monostl-blog.github.io/</loc></url>
+<url><loc>https://monostl-blog.github.io/23.0.0/</loc></url>
+<url><loc>https://monostl-blog.github.io/22.0.0/</loc></url>
+<url><loc>https://monostl-blog.github.io/21.0.0/</loc></url>
+<url><loc>https://monostl-blog.github.io/20.12.0/</loc></url>
 <url><loc>https://monostl-blog.github.io/20.11.0/</loc></url>
 <url><loc>https://monostl-blog.github.io/20.10.0/</loc></url>
 <url><loc>https://monostl-blog.github.io/20.9.0/</loc></url>

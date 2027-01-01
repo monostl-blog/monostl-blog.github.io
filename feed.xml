@@ -2,6 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>mono. — Блог разработки</title><link>https://monostl-blog.github.io/</link><description>Обновления Mono Studio. Как сделать брелок из фото, подготовить модель к 3D-печати и сохранить результат в STL, 3MF или PNG.</description><language>ru</language>
 <atom:link href="https://monostl-blog.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Mono Studio 23.0.0 — Две картинки на одной пластине</title>
+<guid>https://monostl-blog.github.io/23.0.0/</guid><link>https://monostl-blog.github.io/23.0.0/</link>
+<pubDate>Fri, 01 Jan 2027 12:53:53 GMT</pubDate><description>Слева видны горы, справа плывёт парусник. Потяните пластину мышью и посмотрите, как один рисунок сменяет другой. Для первого опыта хватит двух встроенных картинок.</description>
+<enclosure url="https://monostl-blog.github.io/facets.mp4" type="video/mp4" length="576862"/></item>
+<item><title>Mono Studio 22.0.0 — Горы из 1 545 точек</title>
+<guid>https://monostl-blog.github.io/22.0.0/</guid><link>https://monostl-blog.github.io/22.0.0/</link>
+<pubDate>Fri, 01 Jan 2027 12:31:16 GMT</pubDate><description>Одну и ту же фотографию можно напечатать двумя способами. На белой пластине горы складываются из выпуклых тёмных точек. В тёмном панно рисунок проявится, когда за ним загорится свет.</description>
+<enclosure url="https://monostl-blog.github.io/dots.mp4" type="video/mp4" length="672328"/></item>
+<item><title>Mono Studio 21.0.0 — Мастерская на печатном столе</title>
+<guid>https://monostl-blog.github.io/21.0.0/</guid><link>https://monostl-blog.github.io/21.0.0/</link>
+<pubDate>Fri, 01 Jan 2027 12:29:39 GMT</pubDate><description>Два победителя разделили первое место. Как за один раз сделать две одинаковые медали для них и ещё две для второго и третьего места? В Mono 21 для такого заказа хватит трёх строк.</description>
+<enclosure url="https://monostl-blog.github.io/atelier.mp4" type="video/mp4" length="661219"/></item>
+<item><title>Mono Studio 20.12.0 — Четыре брелока из трёх строк</title>
+<guid>https://monostl-blog.github.io/20.12.0/</guid><link>https://monostl-blog.github.io/20.12.0/</link>
+<pubDate>Fri, 01 Jan 2027 11:56:36 GMT</pubDate><description>Два брелока для Миры, по одному для Льва и Рэя. На обороте у Льва нужен номер 07, у остальных — MONO. Весь заказ можно собрать прямо на печатном столе без фотографии.</description>
+<enclosure url="https://monostl-blog.github.io/tags.mp4" type="video/mp4" length="579855"/></item>
 <item><title>Mono Studio 20.11.0 — Пробная печать шести оснований</title>
 <guid>https://monostl-blog.github.io/20.11.0/</guid><link>https://monostl-blog.github.io/20.11.0/</link>
 <pubDate>Fri, 01 Jan 2027 11:30:56 GMT</pubDate><description>Как проверить, что все шесть брелоков лягут на платформу, и не тратить пластик на весь тираж? В «Печатном столе» теперь можно выгрузить только тонкие основания. На примере с корги заодно проверим отверстия и остаток тёмного пластика.</description>
